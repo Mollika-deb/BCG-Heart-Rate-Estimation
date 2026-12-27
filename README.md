@@ -86,6 +86,6 @@ The results highlight the potential of BCG-based heart rate estimation for non-i
 
 ## Academic Context
 
-This project was completed as part of the Biosignal Analytics course within the Master's programme in Data Analytics at the University of Turku, using course-provided materials and helper functions.
+This project was completed as part of the Biosignal Analytics course within the Master's programme in Data Analytics at the University of Turku, using course-provided materials and dataset.
 
 
